@@ -1,0 +1,13 @@
+Deliverables Manifest (Hands-On Assignment 4)
+
+1) Source Code:
+   - fraud_autoencoder_pyod.py
+
+2) Dependencies / Manifest:
+   - requirements.txt
+
+3) Report:
+   - Report.docx 
+4) output:
+   - sample_output.txt
+
